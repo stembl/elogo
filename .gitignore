@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+analysis/data/ridge.npy
+analysis/data/small/

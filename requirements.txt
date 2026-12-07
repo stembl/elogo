@@ -1,0 +1,4 @@
+numpy
+# analysis only
+scipy
+Pillow

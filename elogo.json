@@ -1,0 +1,36 @@
+{
+ "equation": "L = t * phi^n, phi = (1 + sqrt 5) / 2",
+ "base": "t, the stroke thickness",
+ "decisions": {
+  "measure": "centerline of the stroke, everywhere (2026-12-06)",
+  "leg": "hleg = t*phi^2, the leg ends level with the lower-left turn (owner, 2026-12-06)",
+  "small_sizes": "no size rule: the stroke is t at every size (owner, 2026-12-06)"
+ },
+ "exponents": {
+  "t": 0,
+  "H": 5,
+  "W": 4,
+  "Wb": 4,
+  "xv": 3,
+  "yv": 3,
+  "xa": 3,
+  "xb": 3,
+  "yul": 1,
+  "yll": 2,
+  "xll": null,
+  "htop": 1,
+  "hleg": 2,
+  "a1": 0,
+  "b1": 1,
+  "a2": 2,
+  "b2": -1,
+  "a3": 0,
+  "b3": 0,
+  "a4": 0,
+  "b4": 1,
+  "a5": 1,
+  "b5": 1,
+  "a6": 2,
+  "b6": 1
+ }
+}
