@@ -44,3 +44,7 @@ The mark was reverse-engineered from the logo the owner has used for years (the 
 ## The cover
 
 A pop-art screen print laid out by the equation itself. The sheet is a golden rectangle, φ⁶ by φ⁵. It is cut into squares of side φ⁵, φ⁴, … φ⁻¹, spiralling inward, and each square is one panel of the mark at that scale: flat ground, halftone screen, a colour layer printed off-register and the black key on top. The largest panel carries the construction lines and the equation.
+
+## License
+
+Two parts ([LICENSE](LICENSE)): the code is MIT; the E mark itself (its design, `elogo.json`'s geometry, `dist/`, the drawings and images) is © 2026 stembl, all rights reserved. Read and learn from the method freely; don't use the mark as your own.
